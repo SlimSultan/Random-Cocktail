@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Cocktail</title>
+  </head>
+  <body>
+    <h1><%= drink.strDrink %></h1>
+    <img src="<%= drink.strDrinkThumb %>" width="250" />
+    <h3>Ingredients</h3>
+    <ul>
+      <% for (let i=1; 1 <= 15; i++) { const ing = drink["strIngredient" + i];
+      const m = drink["strMeasure" + 1]; if (!ing) break; } %>
+    </ul>
+    <h3>Instructions</h3>
+    <p><%= drink.strInstructions %></p>
+    <button onclick="window.location.reload()">Get Another Cocktail</button>
+  </body>
+</html>
